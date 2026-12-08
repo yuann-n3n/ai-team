@@ -2,6 +2,8 @@
 
 Windows 10/11 환경에서 **Orca (`1.4.296` 기준)**를 이용해 **팀장(Orchestrator) 1명 + 워커(Worker) 여러 명**으로 팀을 구성하고 운영하는 실전 가이드입니다.
 
+> **이 저장소의 README가 팀 운영 기준 문서입니다.** 새 프로젝트에서 팀을 처음부터 잡을 때는 [TEAM-SETUP.md](TEAM-SETUP.md)의 순서와 [`templates/kickoff/`](templates/kickoff/) 지시서 템플릿을 사용하세요.
+
 > 기존 가이드에서 실제 Orca CLI 동작과 달랐던 부분(`orca worktree create` vs `orca orchestration worker-start`, `gemini`/`antigravity` 에이전트 ID 구분 및 팀 워커 운영 기준, `claude` PATH 등록 방식)을 현재 PC 환경에 맞게 보완했습니다.
 
 ---
