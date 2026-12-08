@@ -101,7 +101,7 @@ git push -u origin <팀장 브랜치>:main
 
 - **첫 푸시는 사용자가 직접 터미널에서** 합니다. 에이전트 세션은 로그인 창을 띄울 수 없어 `Cannot prompt because user interactivity has been disabled`로 실패합니다.
 - 원격 URL에 `<소유계정>@`을 넣어야 Git Credential Manager가 다른 저장 계정(예: 회사 계정)으로 푸시하지 않습니다. `gh` 로그인 계정과 git 저장 계정이 다를 수 있습니다.
-- 첫 푸시 뒤에는 로그인 정보가 저장되어 팀장이 `git push`로 올릴 수 있습니다.
+- 첫 푸시 뒤에는 로그인 정보가 저장되어 팀장이 직접 올릴 수 있습니다. 로컬 브랜치 이름이 `main`과 다르면 `git push`만으로는 거부되므로 `git push origin HEAD:main`을 씁니다.
 
 ---
 
