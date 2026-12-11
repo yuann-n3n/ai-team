@@ -5,6 +5,7 @@
 - 팀장: `claude` (Orca 워크스페이스 하나, 직접 코드 수정은 최소화)
 - 워커: `antigravity` 4명 (`gemini-1` ~ `gemini-4`, 각자 child 워크트리)
 - 킥오프 지시서 템플릿: [`templates/kickoff/`](templates/kickoff/)
+- 작업 지시서 템플릿: [`templates/tasks/`](templates/tasks/) — `browser-read.md`: X처럼 로그인이 필요한 페이지를 워커가 `ego-browser`로 읽게 할 때 (`{{NAME}}`, `{{LEAD_WORKSPACE}}`, `{{URL}}`, `{{GOAL}}` 채움)
 - 계정 자동 전환: [`tools/agy-account-rotate.ps1`](tools/agy-account-rotate.ps1) (README 5절)
 
 ---
